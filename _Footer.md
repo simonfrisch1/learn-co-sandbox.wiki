@@ -1,0 +1,1 @@
+_Last updated: {{<% date %>}}_
